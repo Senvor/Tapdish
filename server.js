@@ -6,7 +6,8 @@ const cors = require("cors");
 
 const app = express();
 const PORT = process.env.PORT || 3001;
-const ADMIN_KEY = process.env.ADMIN_KEY || "sigmaboyskibidirizzler";
+const ADMIN_KEY = process.env.ADMIN_KEY;
+if (!ADMIN_KEY) console.warn("ADMIN_KEY is not set: admin routes are disabled.");
 const DATA_DIR = path.join(__dirname, "data");
 const ORDERS_FILE = path.join(DATA_DIR, "orders.json");
 
@@ -70,7 +71,7 @@ app.post("/api/orders", (req, res) => {
 });
 
 app.get("/api/orders", (req, res) => {
-  if (req.get("x-admin-key") !== ADMIN_KEY) {
+  if (!ADMIN_KEY || req.get("x-admin-key") !== ADMIN_KEY) {
     return res.status(401).json({ error: "Unauthorized" });
   }
   res.json(readOrders());
