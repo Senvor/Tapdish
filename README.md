@@ -113,7 +113,11 @@ Tapdish/
 │   ├── style.css    # all the styling
 │   ├── script.js    # cart, checkout and orders logic
 │   └── menu.js      # the 90-dish menu
+├── images/          # README screenshots
 ├── server.js        # Express API
+├── package.json     # dependencies
+├── CNAME            # custom domain for GitHub Pages
+├── LICENSE
 └── .github/workflows/pages.yml  # deploy to GitHub Pages
 ```
 
