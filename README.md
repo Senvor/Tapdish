@@ -31,6 +31,10 @@ The menu has **90 dishes across 6 categories**:
 - Breads & Sides
 - Desserts & Drinks
 
+## Why I Built It
+
+I wanted to build something with a real backend, not just a pretty page. A food ordering app felt perfect because it has everything: a menu to show, a cart to manage, a form to send and a server that has to trust nothing the browser says.
+
 ## Features
 
 - **Menu-style cards** with a veg / non-veg marker, Bestseller and Spicy tags, and a price pill
@@ -42,7 +46,7 @@ The menu has **90 dishes across 6 categories**:
 - **Orders view** for the restaurant side, locked behind an admin key
 - Keyboard friendly: **Esc** closes the cart
 
-## How to Use
+## How to Use It
 
 1. Open the live preview
 2. Pick a category or just scroll
@@ -120,10 +124,6 @@ Tapdish/
 ├── LICENSE
 └── .github/workflows/pages.yml  # deploy to GitHub Pages
 ```
-
-## Why I Built It
-
-I wanted to build something with a real backend, not just a pretty page. A food ordering app felt perfect because it has everything: a menu to show, a cart to manage, a form to send and a server that has to trust nothing the browser says.
 
 ## What I Learned
 
