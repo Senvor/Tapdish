@@ -8,7 +8,7 @@ A food ordering web app with a 90-dish menu, a cart that remembers you, and a re
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Tapdish)
 
-**[Live Preview](https://tapdish.senvor.dev/)**
+**[Website](https://tapdish.senvor.dev/)**
 
 <a href="https://tapdish.senvor.dev/"><img src="images/preview.png" alt="Tapdish menu" width="800" /></a>
 
