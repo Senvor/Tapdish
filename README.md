@@ -10,7 +10,7 @@ A food ordering web app with a 90-dish menu, a cart that remembers you, and a re
 
 **[Live Preview](https://tapdish.senvor.dev/)**
 
-[![Tapdish menu](images/preview.png)](https://tapdish.senvor.dev/)
+<a href="https://tapdish.senvor.dev/"><img src="images/preview.png" alt="Tapdish menu" width="800" /></a>
 
 Featured on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/Senvor), which picked Tapdish as a code corpus for AI agents.
 
